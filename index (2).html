@@ -1,0 +1,161 @@
+<!DOCTYPE html>
+<html lang="vi">
+<head>
+<meta charset="utf-8">
+<meta name="viewport" content="width=device-width, initial-scale=1, viewport-fit=cover">
+<title>Lịch trình Đà Lạt 15–17/01</title>
+<meta name="claude:search" content="Lịch trình 3 ngày ở Đà Lạt từ 15 đến 17/01, chia theo từng ngày với giờ giấc, địa chỉ, thời gian di chuyển và phương án thay thế. Có săn mây Hồng Cafe, hoa anh đào Hồ Xuân Hương, Dinh III, Tháp Viinaphone, chợ đêm. Giao diện đọc trên điện thoại, có liên kết mở Google Maps.">
+<style>
+:root{
+  box-sizing:border-box;
+  padding-top:env(safe-area-inset-top,0px);
+  padding-bottom:env(safe-area-inset-bottom,0px);
+  color-scheme:light;
+  --bg:#edf1ee;--card:#fff;--ink:#1c2b25;--mute:#566860;--line:#cdd8d2;--pine:#1f5a46;--on-pine:#fff;
+  --eat:#a65a1f;--drink:#6b4aa5;--rest:#2f6f98;--sight:#2a7a52;--move:#5f6f68;
+}
+@media (prefers-color-scheme:dark){
+  :root:not([data-theme="light"]){
+    color-scheme:dark;
+    --bg:#0f1915;--card:#17241f;--ink:#e6efe9;--mute:#9db0a6;--line:#2a3b34;--pine:#7fc4a6;--on-pine:#0f1915;
+    --eat:#e3a06a;--drink:#bfa6ea;--rest:#8cc4e6;--sight:#8bd6ae;--move:#a3b3ab;
+  }
+}
+:root[data-theme="dark"]{
+  color-scheme:dark;
+  --bg:#0f1915;--card:#17241f;--ink:#e6efe9;--mute:#9db0a6;--line:#2a3b34;--pine:#7fc4a6;--on-pine:#0f1915;
+  --eat:#e3a06a;--drink:#bfa6ea;--rest:#8cc4e6;--sight:#8bd6ae;--move:#a3b3ab;
+}
+html{scroll-padding-top:calc(env(safe-area-inset-top,0px) + 104px)}
+*,*::before,*::after{box-sizing:inherit}
+body{margin:0;background:var(--bg);color:var(--ink);font:16px/1.5 system-ui,-apple-system,"Segoe UI",Roboto,sans-serif;-webkit-text-size-adjust:100%}
+body::before{content:"";position:fixed;inset:0 0 auto;height:env(safe-area-inset-top,0px);background:var(--bg);z-index:10}
+header{position:sticky;top:env(safe-area-inset-top,0px);z-index:5;background:var(--bg);border-bottom:1px solid var(--line);padding:14px 16px 10px}
+h1{font:700 1.45rem/1.2 Georgia,"Times New Roman",serif;margin:0;color:var(--pine)}
+.sub{margin:4px 0 10px;color:var(--mute);font-size:.88rem}
+.tabs{display:flex;gap:8px}
+.tabs button{flex:1;min-height:44px;border:1px solid var(--line);background:var(--card);color:var(--ink);border-radius:10px;font:inherit;font-weight:600;cursor:pointer;padding:4px 6px;line-height:1.2}
+.tabs button small{display:block;font-weight:400;color:var(--mute);font-size:.72rem}
+.tabs button[aria-selected="true"]{background:var(--pine);border-color:var(--pine);color:var(--on-pine)}
+.tabs button[aria-selected="true"] small{color:inherit;opacity:.85}
+.tabs button:focus-visible,a:focus-visible,summary:focus-visible{outline:3px solid var(--pine);outline-offset:2px}
+main{max-width:640px;margin:0 auto;padding:16px 16px 40px}
+.legend{display:flex;flex-wrap:wrap;gap:6px 14px;font-size:.8rem;color:var(--mute);margin:0 0 14px}
+.legend span::before{content:"";display:inline-block;width:9px;height:9px;border-radius:50%;background:var(--c);margin-right:5px}
+.day-title{font:700 1.15rem/1.3 Georgia,serif;margin:0 0 12px}
+.list{list-style:none;margin:0;padding:0}
+.item{display:grid;grid-template-columns:78px 1fr;gap:0 10px;position:relative}
+.time{font-size:.82rem;font-weight:600;line-height:1.3;padding-top:14px;text-align:right;color:var(--ink);font-variant-numeric:tabular-nums}
+.time span{display:block;font-weight:400;color:var(--mute)}
+.card{background:var(--card);border:1px solid var(--line);border-left:5px solid var(--c);border-radius:10px;padding:12px 12px 10px;margin-bottom:10px}
+.card h3{margin:0;font-size:1rem;line-height:1.3}
+.tag{display:inline-block;font-size:.72rem;font-weight:600;color:var(--c);border:1px solid var(--c);border-radius:20px;padding:0 8px;margin-top:6px;line-height:1.6}
+.addr{margin:6px 0 0;font-size:.88rem;color:var(--mute)}
+.addr a{color:var(--pine);font-weight:600;text-underline-offset:2px}
+.mv{margin:6px 0 0;font-size:.85rem;color:var(--mute)}
+details{margin-top:8px;border-top:1px dashed var(--line);padding-top:6px}
+summary{cursor:pointer;font-size:.85rem;font-weight:600;color:var(--pine);min-height:32px;display:flex;align-items:center}
+details p{margin:4px 0 2px;font-size:.88rem}
+.notes{margin-top:22px;padding:14px;border:1px solid var(--line);border-radius:10px;background:var(--card);font-size:.88rem}
+.notes h2{margin:0 0 6px;font:700 1rem Georgia,serif}
+.notes ul{margin:0;padding-left:18px}
+.notes li{margin:4px 0}
+@media (min-width:480px){.item{grid-template-columns:96px 1fr}}
+</style>
+</head>
+<body>
+<header>
+  <h1>Đà Lạt 15–17/01</h1>
+  <p class="sub">Nhóm 1 đi ô tô từ TP.HCM, nhóm 2 đi xe máy từ Nha Trang. Ở hẻm 41 Hùng Vương.</p>
+  <div class="tabs" role="tablist" id="tabs"></div>
+</header>
+<main>
+  <p class="legend">
+    <span style="--c:var(--eat)">Ăn uống</span><span style="--c:var(--drink)">Quán nước</span><span style="--c:var(--sight)">Tham quan</span><span style="--c:var(--rest)">Nghỉ ngơi</span><span style="--c:var(--move)">Di chuyển</span>
+  </p>
+  <h2 class="day-title" id="dayTitle"></h2>
+  <ol class="list" id="list"></ol>
+  <section class="notes">
+    <h2>Giả định và lưu ý</h2>
+    <ul>
+      <li>Nhóm 1 đến homestay khoảng 05:00. Nhóm 2 xuất phát từ Nha Trang khoảng 04:30 (khoảng 135 km) và đến khoảng 09:00.</li>
+      <li>Giờ di chuyển trong thành phố là ước tính, đã cộng thời gian gửi xe. Kiểm tra lại bằng Google Maps vào ngày đi.</li>
+      <li>Check-in 14:00, check-out trước 12:00.</li>
+      <li>Mỗi buổi chỉ có tối đa 1 quán nước, trừ sáng 17/01 (Hai Người Cafe và Chiếc Cốc Mẻ).</li>
+      <li>Nghỉ ngắn chiều 15/01 (1 tiếng 25 phút), nghỉ 2 tiếng 30 phút trưa 16/01.</li>
+    </ul>
+  </section>
+</main>
+<script>
+var H="Hẻm 41 Hùng Vương, Đà Lạt";
+var DAYS={
+"ngay-15":{tab:"15/01",sub:"Ngày đến",title:"Ngày 15/01: đến nơi, ăn uống, Dinh III, chợ đêm",items:[
+{t:"05:00–09:20",n:"Gom nhóm tại homestay",a:H,q:H,m:"Nhóm 2: Nha Trang đến homestay khoảng 4 tiếng 30 phút",k:"move",o:"Nhóm 1 (ô tô) đến khoảng 05:00 và nghỉ chờ. Nhóm 2 (xe máy) đến khoảng 09:00, gửi xe, gửi hành lý, vệ sinh cá nhân. Chưa nhận phòng được. Xác nhận giờ xuất phát thực tế của nhóm 2 để chỉnh lại giờ ăn sáng."},
+{t:"09:35–10:20",n:"Ăn sáng: Bún bò thố đá Sông Hương",a:"Cầu Mạc Đĩnh Chi, Cam Ly",q:"Bún bò thố đá Sông Hương Cầu Mạc Đĩnh Chi Đà Lạt",m:"~15 phút (đi 09:20)",k:"eat",o:"Mở 06:00–11:00. Quán nằm phía Cam Ly, xa trung tâm hơn một chút. Thay thế: Bánh mì xíu mại Cô Hồng (72 Yersin, 06:00–12:00) hoặc Ri 79 (2 Thông Thiên Học, 06:00–19:00)."},
+{t:"10:35–12:20",n:"Cafe Tùng",a:"Số 6 Khu Hòa Bình",q:"Cafe Tùng 6 Khu Hòa Bình Đà Lạt",m:"~15 phút (đi 10:20)",k:"drink",o:"Chưa có giờ mở cửa, nên xác nhận trước. Thay thế: Ngày cafe (7Bis Đống Đa, 06:30–21:00, chỉ nhận tiền mặt) hoặc Lưng Chừng cafe (31/8 Đường 3/4)."},
+{t:"12:30–13:40",n:"Ăn trưa: Tiệm mì Yên",a:"CN1: 25 Ngô Thì Nhậm. CN2: 95 Nguyễn Thị Nghĩa. CN3: 11 Đồng Tâm",q:"Tiệm mì Yên 25 Ngô Thì Nhậm Đà Lạt",m:"~10 phút (đi 12:20)",k:"eat",o:"Mở 10:30–20:00. Giờ này đông, có thể phải chờ. Chọn chi nhánh gần Cafe Tùng và homestay nhất trên bản đồ."},
+{t:"14:00–15:25",n:"Về homestay, nhận phòng, nghỉ ngơi",a:H,q:H,m:"~20 phút (đi 13:40)",k:"rest",o:"Nhận phòng đúng 14:00. Nghỉ ngắn 1 tiếng 25 phút, nên về sớm tối nay."},
+{t:"15:45–17:10",n:"Dinh III (Dinh Bảo Đại)",a:"1 Đường Triệu Việt Vương",q:"Dinh III Đà Lạt 1 Triệu Việt Vương",m:"~20 phút (đi 15:25)",k:"sight",o:"Mở 07:00–17:30, nên rời trước 17:10. Vé 60.000đ/người, thuê đồ 90.000đ/người. Nếu mệt hoặc mưa thì rút ngắn hoặc bỏ điểm này."},
+{t:"17:25–17:55",n:"Tháp Viinaphone, chụp chiều tối",a:"8 Trần Phú, gần Nhà thờ Con Gà",q:"Tháp Viinaphone 8 Trần Phú Đà Lạt",m:"~15 phút (đi 17:10)",k:"sight",o:"Khung giờ chiều tối đẹp để chụp."},
+{t:"18:05–19:05",n:"Ăn tối: Chân Gà Nướng TN",a:"16B Hoàng Văn Thụ, cuối hẻm",q:"Chân Gà Nướng TN 16B Hoàng Văn Thụ Đà Lạt",m:"~10 phút (đi 17:55)",k:"eat",o:"Mở 12:30–23:00. Thay thế: Lẩu gà lá é Tao Ngộ (10 Bis Ba Tháng Tư, 08:00–22:00)."},
+{t:"19:15–20:40",n:"Chợ đêm Đà Lạt",a:"Khu chợ Đà Lạt",q:"Chợ đêm Đà Lạt",m:"~10 phút (đi 19:05)",k:"sight",o:"Gần chợ có sữa đậu nành Tăng Bạt Hổ (mở từ 15:00) nếu muốn ăn vặt."},
+{t:"21:00–21:20",n:"Về homestay, ngủ sớm",a:H,q:H,m:"~20 phút (đi 20:40)",k:"rest",o:"Sáng 16/01 dậy 04:15 để săn mây."}
+]},
+"ngay-16":{tab:"16/01",sub:"Săn mây",title:"Ngày 16/01: săn mây, hoa anh đào, Trại Mèo Mướp, Tắc Kè Hoa",items:[
+{t:"04:30–05:15",n:"Di chuyển đến Hồng Cafe",a:"WGR9+HFP, đường Lộc Quý, Đa Lộc, Xuân Trường",q:"WGR9+HFP Đà Lạt",m:"~45 phút (ước tính, trời tối và có sương)",k:"move",o:"Quán mở 05:00–09:00 và 15:30–19:30. Liên hệ 0879782107. Nhóm đi xe máy mang áo ấm, đi chậm trên đường sương."},
+{t:"05:15–07:45",n:"Hồng Cafe: săn mây, ngồi cafe",a:"Đường Lộc Quý, Đa Lộc, Xuân Trường",q:"WGR9+HFP Đà Lạt",m:"",k:"drink",o:"Buổi sáng chỉ đi 1 quán nước. Theo ghi chú trong sheet, quán có hoa anh đào."},
+{t:"08:30–09:20",n:"Ăn sáng: Bánh căn Chị 7",a:"1C Hoàng Hoa Thám",q:"Bánh căn chị 7 1C Hoàng Hoa Thám Đà Lạt",m:"~45 phút (đi 07:45)",k:"eat",o:"Mở 06:30–10:00. Thay thế: Bánh căn Yết Kiêu (41 Yết Kiêu) hoặc Bánh mì xíu mại Cô Hồng (72 Yersin, 06:00–12:00)."},
+{t:"09:30–10:10",n:"Ngắm hoa anh đào",a:"Bờ Hồ Xuân Hương",q:"Hồ Xuân Hương Đà Lạt",m:"~10 phút (đi 09:20)",k:"sight",o:"Thời điểm hoa nở thay đổi theo thời tiết, nên xem lại trước ngày đi. Thay thế: đường Trần Quý Cáp hoặc đường Đinh Tiên Hoàng (dốc Nature Land)."},
+{t:"10:15–10:35",n:"Chụp bức tường hoa",a:"Bãi giữ xe CF Đồi Cù, khu Hồ Xuân Hương",q:"Cà phê Đồi Cù Đà Lạt",m:"Đi bộ ~5 phút",k:"sight",o:""},
+{t:"10:50–12:10",n:"Ăn trưa: HAP HAP Riverside Kitchen",a:"Hẻm 4 Đặng Thái Thân, cạnh 1/2 Circle Cafe",q:"HAP HAP Riverside Kitchen Đà Lạt",m:"~15 phút (đi 10:35)",k:"eat",o:"Mở 10:30–15:00 và 16:30–21:30. Thay thế: Lẩu gà lá é Tao Ngộ (10 Bis Ba Tháng Tư)."},
+{t:"12:30–15:00",n:"Về homestay nghỉ ngơi 2 tiếng 30 phút",a:H,q:H,m:"~20 phút (đi 12:10)",k:"rest",o:""},
+{t:"15:25–16:55",n:"Trại Mèo Mướp",a:"Đèo Mimosa, phường Xuân Hương",q:"Trại mèo mướp Đèo Mimosa Đà Lạt",m:"~25 phút (đi 15:00)",k:"drink",o:"Mở 07:30–17:30. Khoảng 110.000đ/người (menu nước)."},
+{t:"17:20–18:50",n:"Ăn tối: Nướng Túi Mơ To",a:"Hẻm 31 Sào Nam, phường Xuân Trường",q:"Nướng Túi Mơ To hẻm 31 Sào Nam Đà Lạt",m:"~25 phút (đi 16:55)",k:"eat",o:"Nên đặt bàn trước: 0818 486 848. Thay thế: Sau nhà Nướng & Chill (90 Hoàng Hoa Thám, 16:30–22:00)."},
+{t:"19:10–20:30",n:"Tắc Kè Hoa",a:"4 Nguyễn Văn Trỗi",q:"Tắc Kè Hoa 4 Nguyễn Văn Trỗi Đà Lạt",m:"~20 phút (đi 18:50)",k:"drink",o:"Mở 18:00–00:00. Cùng đường có Kem bơ Thanh Thảo (76 Nguyễn Văn Trỗi, 08:00–22:30) nếu muốn thêm món ngọt."},
+{t:"20:30–20:50",n:"Về homestay",a:H,q:H,m:"~20 phút",k:"rest",o:""}
+]},
+"ngay-17":{tab:"17/01",sub:"Ngày về",title:"Ngày 17/01: ăn sáng, cafe, flan kem chanh, về",items:[
+{t:"07:45–08:20",n:"Dọn đồ, trả phòng, gửi hành lý",a:H,q:H,m:"",k:"rest",o:"Check-out trước 12:00. Nhờ chủ nhà giữ hành lý đến chiều."},
+{t:"08:30–09:30",n:"Ăn sáng: Bánh mì xíu mại Cô Hồng",a:"72 Yersin",q:"Bánh mì xíu mại Cô Hồng 72 Yersin Đà Lạt",m:"~10 phút (đi 08:20)",k:"eat",o:"Mở 06:00–12:00. Thay thế: Bánh mì xíu mại Ri 79 (2 Thông Thiên Học, 06:00–19:00)."},
+{t:"09:40–11:00",n:"Hai Người Cafe",a:"6A Cô Giang",q:"Hai Người Cafe 6A Cô Giang Đà Lạt",m:"~10 phút (đi 09:30)",k:"drink",o:"Mở 07:00–17:30. Buổi sáng này có 2 điểm nước (Hai Người Cafe và Chiếc Cốc Mẻ), giữ nguyên theo kế hoạch."},
+{t:"11:10–11:50",n:"Flan kem chanh: Chiếc Cốc Mẻ",a:"15 Ngô Huy Diễn, Cam Ly",q:"Chiếc Cốc Mẻ 15 Ngô Huy Diễn Đà Lạt",m:"~10 phút (đi 11:00)",k:"drink",o:"Mở 07:00–13:00. Ghi chú trong sheet: giá cao và nghi seeding. Thay thế: Ngói Đỏ (51/1 Yết Kiêu, mở cả ngày) hoặc Tanoshi (hẻm 30 Triệu Việt Vương, 07:30–12:20, rất đông)."},
+{t:"12:05–13:20",n:"Ăn trưa: Ốc nhồi thịt 33",a:"197 Hai Bà Trưng, Cam Ly",q:"Quán ốc nhồi thịt 33 197 Hai Bà Trưng Đà Lạt",m:"~15 phút (đi 11:50)",k:"eat",o:"Mở 10:00–22:00. Thay thế: HAP HAP Riverside Kitchen."},
+{t:"Từ 13:35",n:"Lấy hành lý, rời Đà Lạt",a:H,q:H,m:"~15 phút từ quán ốc về homestay",k:"move",o:"Nhóm 1 lái ô tô về TP.HCM, nhóm 2 đi xe máy về Nha Trang. Nhóm 2 nên xuất phát trước khoảng 14:00 để qua đèo khi trời còn sáng. Nhóm 1 nên nghỉ giữa đường vì lái xe đường dài."}
+]}
+};
+var KIND={eat:["Ăn uống","--eat"],drink:["Quán nước","--drink"],sight:["Tham quan","--sight"],rest:["Nghỉ ngơi","--rest"],move:["Di chuyển","--move"]};
+function e(s){return String(s).replace(/[&<>"]/g,function(c){return{"&":"&amp;","<":"&lt;",">":"&gt;",'"':"&quot;"}[c]})}
+var tabsEl=document.getElementById("tabs"),listEl=document.getElementById("list"),titleEl=document.getElementById("dayTitle");
+Object.keys(DAYS).forEach(function(id){
+  var b=document.createElement("button");
+  b.type="button";b.setAttribute("role","tab");b.dataset.id=id;
+  b.innerHTML=e(DAYS[id].tab)+"<small>"+e(DAYS[id].sub)+"</small>";
+  b.onclick=function(){location.hash=id};
+  tabsEl.appendChild(b);
+});
+function show(){
+  var id=location.hash.slice(1);
+  if(!DAYS[id])id="ngay-15";
+  var d=DAYS[id];
+  Array.prototype.forEach.call(tabsEl.children,function(b){b.setAttribute("aria-selected",b.dataset.id===id?"true":"false")});
+  titleEl.textContent=d.title;
+  document.title="Lịch trình Đà Lạt "+d.tab;
+  listEl.innerHTML=d.items.map(function(it){
+    var k=KIND[it.k];
+    var parts=it.t.split("–");
+    var time=parts.length>1?e(parts[0])+"<span>đến "+e(parts[1])+"</span>":e(it.t);
+    var map="https://www.google.com/maps/search/?api=1&query="+encodeURIComponent(it.q);
+    return '<li class="item"><div class="time">'+time+'</div><div class="card" style="--c:var('+k[1]+')">'
+      +'<h3>'+e(it.n)+'</h3><span class="tag">'+k[0]+'</span>'
+      +'<p class="addr">'+e(it.a)+' <a href="'+map+'" target="_blank" rel="noopener">Mở bản đồ</a></p>'
+      +(it.m?'<p class="mv">Di chuyển: '+e(it.m)+'</p>':'')
+      +(it.o?'<details><summary>Ghi chú và phương án thay thế</summary><p>'+e(it.o)+'</p></details>':'')
+      +'</div></li>';
+  }).join("");
+  window.scrollTo(0,0);
+}
+window.addEventListener("hashchange",show);
+show();
+</script>
+</body>
+</html>
